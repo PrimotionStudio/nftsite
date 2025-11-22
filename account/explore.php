@@ -135,6 +135,9 @@ $num_coll = mysqli_num_rows($query_coll);
 										<?= time_ago(strtotime($get_live_nft["datetime"])) . " - " . date("d F Y, h:ia", strtotime($get_live_nft["datetime"])) ?>
 									</p>
 								</div>
+								<?php if ($get_live_nft['user_id'] != $get_user['id']) : ?>
+									<a href="buy_nft.php?id=<?= $get_live_nft['id'] ?>" class="btn btn-primary mt-2">Buy Now</a>
+								<?php endif; ?>
 							</div>
 						</div>
 					</div>
