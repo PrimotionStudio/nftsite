@@ -9,8 +9,9 @@
 	<hr class="horizontal light mt-0 mb-2" />
 	<div class="collapse navbar-collapse w-auto" id="sidenav-collapse-main">
 		<ul class="navbar-nav">
+			<?php $page = substr($_SERVER['SCRIPT_NAME'], strrpos($_SERVER['SCRIPT_NAME'], "/") + 1); ?>
 			<li class="nav-item">
-				<a class="nav-link text-white active bg-gradient-primary" href="explore">
+				<a class="nav-link text-white <?= $page == 'explore.php' ? 'active bg-gradient-primary' : '' ?>" href="explore.php">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
 						<i class="material-icons opacity-10">public</i>
 					</div>
@@ -18,7 +19,7 @@
 				</a>
 			</li>
 			<li class="nav-item">
-				<a class="nav-link text-white" href="my-nfts">
+				<a class="nav-link text-white <?= $page == 'my-nfts.php' ? 'active bg-gradient-primary' : '' ?>" href="my-nfts.php">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
 						<i class="material-icons opacity-10">collections</i>
 					</div>
@@ -26,7 +27,7 @@
 				</a>
 			</li>
 			<li class="nav-item">
-				<a class="nav-link text-white" href="create-nfts">
+				<a class="nav-link text-white <?= $page == 'create-nfts.php' ? 'active bg-gradient-primary' : '' ?>" href="create-nfts.php">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
 						<i class="material-icons opacity-10">add_to_photos</i>
 					</div>
@@ -34,7 +35,7 @@
 				</a>
 			</li>
 			<li class="nav-item">
-				<a class="nav-link text-white" href="bids">
+				<a class="nav-link text-white" href="#">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
 						<i class="material-icons opacity-10">notifications_none</i>
 					</div>
@@ -42,7 +43,7 @@
 				</a>
 			</li>
 			<li class="nav-item">
-				<a class="nav-link text-white" href="profile">
+				<a class="nav-link text-white" href="#">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
 						<i class="material-icons opacity-10">account_circle</i>
 					</div>
@@ -55,19 +56,11 @@
 				</h6>
 			</li>
 			<li class="nav-item">
-				<a class="nav-link text-white" href="add-funds">
+				<a class="nav-link text-white" href="wallet.php">
 					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-						<i class="material-icons opacity-10">attach_money</i>
+						<i class="material-icons opacity-10">account_balance_wallet</i>
 					</div>
-					<span class="nav-link-text ms-1">Add Funds</span>
-				</a>
-			</li>
-			<li class="nav-item">
-				<a class="nav-link text-white" href="withdraw">
-					<div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-						<i class="material-icons opacity-10">arrow_upward</i>
-					</div>
-					<span class="nav-link-text ms-1">Withdraw</span>
+					<span class="nav-link-text ms-1">Wallet</span>
 				</a>
 			</li>
 		</ul>
